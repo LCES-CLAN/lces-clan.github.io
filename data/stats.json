@@ -7,12 +7,12 @@
     "bot_members": 1,
     "voice_members": 0,
     "presence": {
-      "online": 2,
-      "idle": 2,
+      "online": 3,
+      "idle": 1,
       "dnd": 0,
       "offline": 14
     },
-    "last_updated": "2026-12-04T00:50:44.663969+00:00",
+    "last_updated": "2026-12-04T01:10:44.663534+00:00",
     "invite_url": "https://discord.gg/YFMDn67QHj"
   }
 }
