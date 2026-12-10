@@ -3,16 +3,16 @@
     "guild_id": 1526033606349426798,
     "guild_name": "Liberty City Emergency Services",
     "members": 18,
-    "online_members": 7,
+    "online_members": 8,
     "bot_members": 1,
     "voice_members": 0,
     "presence": {
-      "online": 4,
+      "online": 5,
       "idle": 1,
       "dnd": 2,
-      "offline": 11
+      "offline": 10
     },
-    "last_updated": "2026-12-10T01:30:44.664027+00:00",
+    "last_updated": "2026-12-10T01:50:44.664411+00:00",
     "invite_url": "https://discord.gg/bpJgNVSQ9t"
   }
 }
