@@ -8,11 +8,11 @@
     "voice_members": 0,
     "presence": {
       "online": 4,
-      "idle": 1,
-      "dnd": 2,
+      "idle": 2,
+      "dnd": 1,
       "offline": 11
     },
-    "last_updated": "2026-12-14T23:25:49.466961+00:00",
+    "last_updated": "2026-12-14T23:45:49.466525+00:00",
     "invite_url": "https://discord.gg/vegJb9GbfW"
   }
 }
