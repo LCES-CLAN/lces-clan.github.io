@@ -5,14 +5,14 @@
     "members": 18,
     "online_members": 9,
     "bot_members": 1,
-    "voice_members": 1,
+    "voice_members": 0,
     "presence": {
       "online": 4,
       "idle": 4,
       "dnd": 1,
       "offline": 9
     },
-    "last_updated": "2026-12-21T00:09:43.309088+00:00",
+    "last_updated": "2026-12-21T00:29:43.308954+00:00",
     "invite_url": "https://discord.gg/qQshaWHpr7"
   }
 }
